@@ -1,0 +1,100 @@
+{
+  "title": "Lean bounds for BR(2,6) and BR(2,9) with computer-assisted BR(2,6) <= 20 conditional in Lean on (18,13,4,6) UNSAT",
+  "description": "Pass 2 proves 19 <= BR(2,6) <= 21 in Lean 4.36.0 and improves the upper bound to 20 by a computer-assisted proof. In Lean the order-20 result is conditional on (18,13,4,6) UNSAT. Exact integer verification and exhaustive C++20 searches establish the rectangle premise outside Lean. The project also formalizes both earlier numerical bounds 34 <= BR(2,9) <= 37 from Wayde Lyle's releases 10.5281/zenodo.25770140 and 10.5281/zenodo.25773527. The archive includes the proofs, witnesses, integer certificates, verification programs, search logs and report.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "keywords": [
+    "bipartite Ramsey numbers",
+    "Lean 4",
+    "formal verification",
+    "Zarankiewicz numbers",
+    "extremal graph theory",
+    "Farkas certificates",
+    "projective planes"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25773527",
+      "relation": "continues",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25770140",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/S0012-365X(99)00370-2",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1604.01257",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.7907/jkr3-f689",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.37236/6980",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2605.12030",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.5281/zenodo.19700858",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/yogesh2kk/thesis_project/blob/main/thesis_YogeshKumar.pdf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/jasondavies/zarankiewicz-ramsey/blob/main/paper/order-six.pdf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hexagonmath.org/abs/2612.11180",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://li01.tci-thaijo.org/index.php/cast/article/view/122448",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.iaeng.org/publication/IMECS2017/IMECS2017_pp976-978.pdf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/google-deepmind/formal-papers/blob/main/PaperLib/Combinatorics/Ramsey/BipartiteRamsey.lean",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://repository.rit.edu/theses/8626/",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

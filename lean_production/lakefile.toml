@@ -1,0 +1,29 @@
+name = "Comp10BR29Pass2"
+version = "0.1.0"
+defaultTargets = ["Comp10BR29Pass2"]
+moreLeanArgs = ["-j2"]
+
+[[lean_lib]]
+name = "Comp10BR29Pass2"
+roots = [
+  "Ramsey",
+  "Counting",
+  "FlowDual",
+  "BR29Tables",
+  "BR29Check2",
+  "BR29Check3",
+  "BR29Check4",
+  "BR29Check5",
+  "BR29Check6",
+  "BR29Check7",
+  "BR29Check8",
+  "BR29Check9",
+  "BR29Cert",
+  "BR29Terminal",
+  "BR29Main",
+  "BR29Lower34",
+  "BR26Lower",
+  "BR26Upper21",
+  "BR26Upper20Square",
+  "Pass2Main"
+]
